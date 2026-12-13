@@ -1,3 +1,5 @@
+![llmcat.nvim — Prepare code context in Neovim](.github/cover.png)
+
 # llmcat.nvim
 
 [llmcat.nvim](https://github.com/doganarif/llmcat.nvim) is a Neovim plugin that integrates [llmcat](https://github.com/azer/llmcat) into Neovim.
